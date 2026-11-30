@@ -3,7 +3,6 @@
 # 格式: 规则类型,匹配值 (不带策略组; 策略组由 OpenClash 配置中的引用行指定)
 
 DOMAIN-SUFFIX,altana.com
-DOMAIN-SUFFIX,altana
 DOMAIN-SUFFIX,byk.com
 DOMAIN-SUFFIX,office365.com
 DOMAIN-SUFFIX,office.com
