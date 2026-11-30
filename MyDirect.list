@@ -10,3 +10,10 @@ DST-PORT,139
 DOMAIN-SUFFIX,partner.microsoftonline.cn
 DOMAIN-SUFFIX,office365.cn
 DOMAIN-SUFFIX,partner.outlook.cn
+
+# 从 11-22 配置补回的直连域名（迁移时遗漏）
+DOMAIN-SUFFIX,ipify.org
+DOMAIN-SUFFIX,oray.com
+DOMAIN-SUFFIX,3322.net
+DOMAIN-SUFFIX,yinghualuo.cn
+DOMAIN-SUFFIX,ipw.cn
