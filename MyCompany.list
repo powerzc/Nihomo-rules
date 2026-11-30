@@ -1,0 +1,32 @@
+# 公司与 Microsoft 365 域名
+# altana / byk / Office365 / Teams 等，走 Company 组
+# 格式: 规则类型,匹配值 (不带策略组; 策略组由 OpenClash 配置中的引用行指定)
+
+DOMAIN-SUFFIX,altana.com
+DOMAIN-SUFFIX,altana
+DOMAIN-SUFFIX,byk.com
+DOMAIN-SUFFIX,office365.com
+DOMAIN-SUFFIX,office.com
+DOMAIN-SUFFIX,office.net
+DOMAIN-SUFFIX,microsoft365.com
+DOMAIN-SUFFIX,cloud.microsoft
+DOMAIN-SUFFIX,outlook.com
+DOMAIN-SUFFIX,msidentity.com
+DOMAIN-SUFFIX,msftidentity.com
+DOMAIN-SUFFIX,microsoftazuread-sso.com
+DOMAIN-SUFFIX,msedge.net
+DOMAIN-SUFFIX,microsoftonline.com
+DOMAIN-SUFFIX,microsoftonline-p.com
+DOMAIN-SUFFIX,onmicrosoft.com
+DOMAIN-SUFFIX,sharepoint.com
+DOMAIN-SUFFIX,onedrive.com
+DOMAIN-SUFFIX,live.com
+DOMAIN-SUFFIX,microsoft.com
+DOMAIN-SUFFIX,msauth.net
+DOMAIN-SUFFIX,msftauth.net
+DOMAIN-SUFFIX,msocdn.com
+DOMAIN-SUFFIX,skype.com
+DOMAIN-SUFFIX,lync.com
+IP-CIDR,13.107.64.0/18,no-resolve
+IP-CIDR,52.112.0.0/14,no-resolve
+IP-CIDR,52.122.0.0/15,no-resolve

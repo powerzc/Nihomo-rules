@@ -1,0 +1,4 @@
+# My self-hosted Emby domains
+# Format: classical / text (one rule per line, no proxy group)
+# DOMAIN-SUFFIX matches the domain itself and all subdomains
+DOMAIN-SUFFIX,okemby.org

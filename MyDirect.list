@@ -1,0 +1,12 @@
+# 直连域名与端口
+# Azure 中国网关 / SMB / 世纪互联，必须直连
+# 格式: 规则类型,匹配值 (不带策略组; 策略组由 OpenClash 配置中的引用行指定)
+
+IP-CIDR,100.64.0.0/10,no-resolve
+DOMAIN-SUFFIX,chinacloudapi.cn
+DOMAIN-SUFFIX,chinacloudapi.com
+DST-PORT,445
+DST-PORT,139
+DOMAIN-SUFFIX,partner.microsoftonline.cn
+DOMAIN-SUFFIX,office365.cn
+DOMAIN-SUFFIX,partner.outlook.cn

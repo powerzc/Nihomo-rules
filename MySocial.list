@@ -1,0 +1,9 @@
+# 社交域名
+# Facebook / WhatsApp
+# 格式: 规则类型,匹配值 (不带策略组; 策略组由 OpenClash 配置中的引用行指定)
+
+DOMAIN-SUFFIX,fbcdn.net
+DOMAIN-SUFFIX,facebook.net
+DOMAIN-SUFFIX,facebook.com
+DOMAIN-SUFFIX,whatsapp.com
+DOMAIN-SUFFIX,whatsapp.net
